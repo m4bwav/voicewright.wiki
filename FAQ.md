@@ -1,6 +1,6 @@
 ## Which engine should I use?
 
-By job, licence and hardware, one per project; the table is `references/engines.md`. For local cloning VoxCPM2 is tried first, then Qwen3-TTS, then Chatterbox. That order rests on one listener and one pilot scene: a blind bake-off tied VoxCPM2 and Qwen3 at 2 picks each with Chatterbox at 0, and VoxCPM2 kept the pilot scene with the agent's guess shown first. It is a default, not a ranking.
+By job, licence and hardware, one per project; the table is `references/engines.md`. For local cloning VoxCPM2 is tried first, then Qwen3-TTS, then Chatterbox. That order rests on one listener and one pilot scene: a blind bake-off tied VoxCPM2 and Qwen3 at 2 picks each with Chatterbox at 0, and VoxCPM2 kept the pilot scene with the agent's guess shown first. A later five-engine listen gave VoxCPM2 2, Qwen3-TTS 1, Chatterbox 1, IndexTTS-2.5 0 and Ming-3.0 tiny 0, with the guess shown first on three of four voices. It is a default, not a ranking.
 
 ## Can it clone my own or a relative's voice?
 
