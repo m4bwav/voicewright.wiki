@@ -16,7 +16,7 @@ These two lines come from the README and were **not tested** for this wiki. Then
 | pitch and spectrum | numpy |
 | identity checks (`cast`, `library`, `line`) | numpy, onnxruntime, and a 27 MB speaker model from `vw.py setup` (WeSpeaker CAM++, CC BY 4.0) |
 | `finish`, `review` | ffmpeg |
-| generating audio | an engine of your choice; batch runners are included for VoxCPM2, Qwen3-TTS and Chatterbox |
+| generating audio | an engine of your choice; batch runners are included for VoxCPM2, Qwen3-TTS, Chatterbox, IndexTTS-2.5 and Ming-3.0 tiny |
 
 ## A first bible by hand
 
