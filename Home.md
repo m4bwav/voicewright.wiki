@@ -20,6 +20,7 @@ The type you asked for arriving as a caricature has no command. The skill handle
 - [Reading the numbers](Reading-The-Numbers): what each score was calibrated on, and what it cannot tell you.
 - [Errors and edge cases](Errors-And-Edge-Cases): messages and exit codes.
 - [FAQ](FAQ): engines, consent, stock voices.
+- [Works with](Works-With): the plugins it pairs with and why.
 - [Versions and upgrading](Versions-And-Upgrading) and [Development](Development).
 
 ## What it will not do

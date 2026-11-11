@@ -7,6 +7,7 @@
 - [Reading the numbers](Reading-The-Numbers)
 - [Errors and edge cases](Errors-And-Edge-Cases)
 - [FAQ](FAQ)
+- [Works with](Works-With)
 
 **The releases**
 
