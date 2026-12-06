@@ -1,7 +1,13 @@
-**Using it**
+**Setup**
 
 - [Home](Home)
 - [Getting started](Getting-Started)
+- [Install Python](Install-Python)
+- [Install ffmpeg](Install-Ffmpeg)
+- [Troubleshooting](Troubleshooting)
+
+**Using it**
+
 - [Commands](Commands)
 - [The voice bible](The-Voice-Bible)
 - [Reading the numbers](Reading-The-Numbers)

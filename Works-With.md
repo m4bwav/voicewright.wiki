@@ -1,5 +1,3 @@
-# Works with
-
 voicewright owns voices: designing one, casting truly different candidates, keeping each voice the same over time, and recording consent and provenance. The contract with other plugins is one file, `voices.json` (schema 1). Each plugin reads it, none imports another, and each works alone.
 
 ## cinewright

@@ -1,3 +1,13 @@
+New to this? Do these in order, skipping any you already have.
+
+1. Python 3.9 or later. Skip if `python --version` prints 3.9 or later; otherwise see [Install Python](Install-Python).
+2. For pitch and identity checks: numpy, onnxruntime and the speaker model ([details](Install-Python#add-numpy-onnxruntime-and-the-speaker-model)).
+3. For `finish`, `review` and takes that are not WAV: ffmpeg ([Install ffmpeg](Install-Ffmpeg)).
+4. A voice engine of your choice, installed by its own instructions; [Which engine should I use?](FAQ#which-engine-should-i-use) helps pick one.
+5. The plugin, as in [Install](#install) below.
+
+Stuck? See [Troubleshooting](Troubleshooting).
+
 ## Install
 
 <!-- snippets: skip (installs the plugin into Claude Code; not run in the verification, and voicewright is not installed on the machine that ran it) -->
@@ -12,10 +22,10 @@ These two lines come from the README and were **not tested** for this wiki. Then
 
 | feature | needs |
 |---|---|
-| bible and level checks | Python 3.9 or later |
+| bible and level checks | [Python 3.9 or later](Install-Python) |
 | pitch and spectrum | numpy |
 | identity checks (`cast`, `library`, `line`) | numpy, onnxruntime, and a 27 MB speaker model from `vw.py setup` (WeSpeaker CAM++, CC BY 4.0) |
-| `finish`, `review` | ffmpeg |
+| `finish`, `review` | [ffmpeg](Install-Ffmpeg) |
 | generating audio | an engine of your choice; batch runners are included for VoxCPM2, Qwen3-TTS, Chatterbox, IndexTTS-2.5 and Ming-3.0 tiny |
 
 ## A first bible by hand
