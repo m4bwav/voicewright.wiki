@@ -2,11 +2,11 @@ voicewright owns voices: designing one, casting truly different candidates, keep
 
 ## cinewright
 
-- **What crosses:** cinewright plans shots and lines. voicewright gives each character a voice and keeps it steady from take to take. `cinewright-voice` calls voicewright when it is installed.
-- **History:** the bible extends cinewright's original format and keeps `character`. `VW migrate` brings an older film's bible across.
-- **Why both:** AI films lose a character's voice between scenes. A versioned bible both plugins read keeps the voice stable, and drift checks catch it when it slips.
+- What crosses: cinewright plans shots and lines. voicewright gives each character a voice and keeps it steady from take to take. `cinewright-voice` calls voicewright when it is installed.
+- History: the bible extends cinewright's original format and keeps `character`. `VW migrate` brings an older film's bible across.
+- Why both: AI films lose a character's voice between scenes. A versioned bible both plugins read keeps the voice stable, and drift checks catch it when it slips.
 
-**Example:** a short film with four speaking parts. voicewright designs four distinct sheets, checks that the cast hasn't collapsed into two voices, and you pick on an askwright page. cinewright then renders every line from the bible, and a drift check runs on each take.
+Example: a short film with four speaking parts. voicewright designs four distinct sheets, checks that the cast hasn't collapsed into two voices, and you pick on an askwright page. cinewright then renders every line from the bible, and a drift check runs on each take.
 
 ## musicwright
 

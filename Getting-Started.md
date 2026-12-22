@@ -10,7 +10,7 @@ Stuck? See [Troubleshooting](Troubleshooting).
 
 ## Install
 
-<!-- snippets: skip (installs the plugin into Claude Code; not run in the verification, and voicewright is not installed on the machine that ran it) -->
+<!-- snippets: skip (installs the plugin into Claude Code; not run in the verification) -->
 ```sh
 claude plugin marketplace add m4bwav/voicewright
 claude plugin install voicewright@voicewright
@@ -27,6 +27,7 @@ These two lines come from the README and were **not tested** for this wiki. Then
 | identity checks (`cast`, `library`, `line`) | numpy, onnxruntime, and a 27 MB speaker model from `vw.py setup` (WeSpeaker CAM++, CC BY 4.0) |
 | `finish`, `review` | [ffmpeg](Install-Ffmpeg) |
 | generating audio | an engine of your choice; batch runners are included for VoxCPM2, Qwen3-TTS, Chatterbox, IndexTTS-2.5 and Ming-3.0 tiny |
+| `words --transcribe` | faster-whisper (`pip install faster-whisper`); any other recogniser works through a `transcripts.json` |
 
 ## A first bible by hand
 

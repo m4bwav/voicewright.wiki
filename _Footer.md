@@ -1,1 +1,1 @@
-This wiki describes voicewright 0.1.4 and was last updated on 2026-11-06. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/voicewright/issues). Not on a package registry: install from this repository.
+This wiki describes voicewright 0.9.1 and was last updated on 2026-12-22. The plugin is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/voicewright/issues). Not on a package registry: install from this repository.

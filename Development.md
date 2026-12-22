@@ -6,14 +6,16 @@
 | `skills/voicewright/references/` | engines, design, bible, generate, thresholds, finish, rights |
 | `skills/voicewright/scripts/vw.py` | the command line |
 | `skills/voicewright/scripts/engines/` | batch runners |
-| `tests/` | offline unit tests |
+| `tests/` | offline unit tests; those for identity need numpy and are skipped without it |
+| `scripts/budget.py` | size budget of the installed copy |
 | `evals/` | agent evals |
 
 ## Tests
 
 <!-- snippets: skip (the repository's own commands, run as written while making this page) -->
 ```sh
-python -m pytest -q tests
+python -m unittest discover -s tests
+python scripts/budget.py
 ```
 
 ## Evals
@@ -23,3 +25,5 @@ python -m pytest -q tests
 ## Rules
 
 Thresholds change only with a calibration note. Samples published with the plugin must be voices with clear rights.
+
+The examples of this wiki run with `python ai-docs/notes/2026-12-22-wiki-verify.py <tag>`, which clones that tag.

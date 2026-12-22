@@ -1,6 +1,6 @@
 ## Which engine should I use?
 
-By job, licence and hardware, one per project; the table is `references/engines.md`. For local cloning VoxCPM2 is tried first, then Qwen3-TTS, then Chatterbox. That order rests on one listener and one pilot scene: a blind bake-off tied VoxCPM2 and Qwen3 at 2 picks each with Chatterbox at 0, and VoxCPM2 kept the pilot scene with the agent's guess shown first. A later five-engine listen gave VoxCPM2 2, Qwen3-TTS 1, Chatterbox 1, IndexTTS-2.5 0 and Ming-3.0 tiny 0, with the guess shown first on three of four voices. It is a default, not a ranking.
+By job, licence and hardware, one per project; the table is `references/engines.md`. For local cloning VoxCPM2 is tried first, then Qwen3-TTS, then Chatterbox. That order rests on one listener and one pilot scene: a blind bake-off tied VoxCPM2 and Qwen3 at 2 picks each with Chatterbox at 0, and VoxCPM2 kept the pilot scene with the agent's guess shown first. A later five-engine listen gave VoxCPM2 2, Qwen3-TTS 1, Chatterbox 1, IndexTTS-2.5 0 and Ming-3.0 tiny 0, with the guess shown first on three of four voices. It is a default, not a ranking. Checked again on 2026-12-22: VoxCPM2, Qwen3-TTS, Chatterbox and IndexTTS had no new release, and ZONOS3-Mini is the next one to test.
 
 ## Can it clone my own or a relative's voice?
 
@@ -22,9 +22,13 @@ Not shown. They tied 2 to 2 in one blind listen, so the skill renders both, unle
 
 Not unless `measure` finds noise. On clean takes one listener could not tell `afftdn` from the original; that shows no gain, not harm.
 
+## Can I sell what I make?
+
+It depends on the engine. VoxCPM2, Qwen3-TTS and Kokoro are Apache-2.0, Chatterbox is MIT. F5-TTS and OmniVoice weights allow no commercial use, and Higgs TTS 3 allows it only for creators' own channels. The list with dates is in [engines.md](https://github.com/m4bwav/voicewright/blob/main/skills/voicewright/references/engines.md); read the licence on the day.
+
 ## Does it use Hume?
 
-No, and it advises against starting on Hume's Octave or EVI. Third-party pages quote a Hume notice ending both on 2026-11-13; Hume's current docs list only its Audio Decisions API, and the notice itself was not read on a Hume page.
+No. Hume's speech API was retired on 2026-11-13; its address answers with that notice.
 
 ## Does it work with cinewright and musicwright?
 

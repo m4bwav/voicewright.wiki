@@ -38,6 +38,20 @@ These were not triggered for this page.
 
 ## Edge cases
 
-- `measure` and `line` exit 1 on a finding. FAIL and DRIFT are not verdicts until heard, but do not deliver them unheard.
+- `measure`, `line`, `words` and `takes` exit 1 on a finding. FAIL, DRIFT and CHECK are not verdicts until heard, but do not deliver them unheard.
 - A `cast` warning between 0.45 and 0.55 exits 0.
-- `line` also prints `LISTEN:` warnings that never change the exit code: pitch over 4 semitones from the reference, or under 1.5 or over 4.5 words per second, using `text` from the `.json` beside the clip. These are uncalibrated.
+- `LISTEN:` marks in `line` never change the exit code.
+- A voice of the bible whose reference file is gone is named and left out of the comparison:
+
+```sh
+vw.py line voices.json keeper lines/keeper_01_t1.wav
+```
+
+```text
+ok 0.818 f0 +12.3 st LISTEN:PITCH lines/keeper_01_t1.wav
+1 lines, mean 0.818, bar 0.450, 0 drift, compared with 1 other voice(s)
+not compared: captain (no reference clip)
+```
+
+- `NO-LINE` in `words` means that no id in the script fits the clip's name. Before 0.9.1 such a clip was scored against the line at the same position, so a correct read could fail.
+- `say --lines` rewrites a `.json` line list only. `words` and `takes` also read `.csv` and `.tsv`.
