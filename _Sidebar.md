@@ -9,6 +9,7 @@
 **Using it**
 
 - [Commands](Commands)
+- [Command list](Command-List)
 - [The voice bible](The-Voice-Bible)
 - [Reading the numbers](Reading-The-Numbers)
 - [Errors and edge cases](Errors-And-Edge-Cases)

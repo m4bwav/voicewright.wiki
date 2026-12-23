@@ -40,6 +40,7 @@ The type you asked for arriving as a caricature has no command. The skill handle
 
 - [Getting started](Getting-Started): install, and a first bible.
 - [Commands](Commands): every `vw.py` command with real output.
+- [Command list](Command-List): every command of `vw.py` 0.9.3 with its options, from the tool's own help.
 - [The voice bible](The-Voice-Bible): the `voices.json` file other tools read.
 - [Reading the numbers](Reading-The-Numbers): what each score was calibrated on, and what it cannot tell you.
 - [Errors and edge cases](Errors-And-Edge-Cases): messages and exit codes.
